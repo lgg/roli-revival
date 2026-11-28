@@ -11,6 +11,7 @@ The aim is to make these expressive musical instruments useful for decades, inde
 - [Why this project exists](#why-this-project-exists)
 - [Current status](#current-status)
 - [Community and coordination](#community-and-coordination)
+- [Official services, desktop recovery and administration contacts](#official-services-desktop-recovery-and-administration-contacts)
 - [Android: install the original NOISE APK](#android-install-the-original-noise-apk)
 - [Connect and play without NOISE](#connect-and-play-without-noise)
 - [Preserve mobile soundpacks](#preserve-mobile-soundpacks)
@@ -91,6 +92,74 @@ Start here before duplicating work:
 - **u/Quantum_Crusher** was identified in earlier research as a ROLI Vault organizer; confirm attribution in the archive thread and ask whether the mobile starter bundle is in the inventory.
 - An earlier report in the Android discussion suggested that an owner had downloaded soundpacks and could investigate their recovery. Exact comment and recovered files have not yet been verified; follow up in the thread.
 - [GRAB maintainers](https://github.com/demixme/GRAB/issues): coordinate protocol and device configuration research rather than implementing the same functionality twice.
+
+## Official services, desktop recovery and administration contacts
+
+**Status snapshot: 2026-11-28.** A public HTML page being retrievable does not prove that its authentication, entitlement, download or support backend works. The following are public endpoints and documented recovery options; authenticated tests are still needed.
+
+| Service | Observed status / useful link |
+| --- | --- |
+| [ROLI website](https://roli.com/) | Public page retrievable; commerce and support continuity not assured |
+| [My ROLI](https://my.roli.com/) | Login/register landing page retrievable; account functionality untested |
+| [ROLI Auth](https://auth.roli.com/signin) | Login form indexed/retrievable; successful authentication untested |
+| [ROLI Connect downloads](https://roli.com/us/static/download-roli-connect) | Public page retrievable; download links redirect to versioned installers, binary transfer unverified |
+| [ROLI Start](https://roli.com/us/static/start) | Setup and product documentation lead |
+| [ROLI Support](https://support.roli.com/) / [Freshdesk mirror](https://rolisupport.freshdesk.com/) | Knowledge base articles retrievable; staff response not guaranteed |
+| [Official support forum](https://support.roli.com/support/discussions) | Historical forum linked from My ROLI; direct fetch failed in this check |
+| [Support login](https://support.roli.com/en/support/login) / [ticket form](https://support.roli.com/support/tickets/new) | Official support routes; ticket handling not verified |
+| [BLOCKS developer FAQ](https://support.roli.com/en/support/solutions/articles/36000019129-blocks-developer-faq) | Officially recommends the JUCE forum for BLOCKS SDK questions |
+| [JUCE forum](https://forum.juce.com/) | Relevant developer community; not a guarantee of ROLI staff involvement |
+| [ROLI GitHub organization](https://github.com/WeAreROLI) | Historical source and public repository contributors |
+| [Poly Expression ROLI forum](https://community.polyexpression.com/c/roli/11) | Independent MPE and ROLI community |
+| [Poly Expression administration discussion](https://community.polyexpression.com/t/roli-in-very-serious-financial-trouble-again-roland-lamb-removed/2566) | Community reports of service interruptions |
+| [ROLI Learn iOS listing](https://apps.apple.com/us/app/roli-learn-piano-lessons/id1481450834) | Historical store listing indexed; current installation not verified, third-party archive reports removal in October |
+| [ROLI Learn Android listing](https://play.google.com/store/apps/details?id=com.roli.lumi) | Historical store listing indexed; install, login and lessons untested |
+| Official ROLI Discord | Reported offline by MusicTech in November; separate community Discord invitations above are not official |
+
+### Desktop software download links
+
+Prefer official publisher URLs, verify digital signatures and record hashes after download. The following links are public installer redirects; the research check could retrieve the redirect targets but could not download the binary files. Do not confuse installer availability with a valid software license.
+
+| Software | Windows | macOS |
+| --- | --- | --- |
+| ROLI Connect (1.6.4, documented release 2025-12-11) | [Official installer](https://roli.com/download-connect-win) | [Official installer](https://roli.com/download-connect-osx) |
+| ROLI Connect (alternate API) | [Windows](https://api.roli.com/api/v1/product/com.roli.hub/latest/windows64) | [macOS](https://api.roli.com/api/v1/product/com.roli.hub/latest/osx) |
+| ROLI Dashboard (Windows redirect showed 4.7.2) | [Windows](https://api.roli.com/api/v1/product/com.roli.rolidashboard/latest/windows64) | [macOS](https://api.roli.com/api/v1/product/com.roli.rolidashboard/latest/osx) |
+
+Further official CDN links for Equator v1, Cypher2 and Strobe2 were reported in [this community installer inventory](https://www.reddit.com/r/ROLI/comments/1wicll1/direct_links_to_dashboard_connect_equator_cypher2/). The same post explains that Equator2, Studio Player, Airwave and the hardware driver use another delivery mechanism. It also points to an [Internet Archive mirror](https://archive.org/details/roli-software-suite-mirror-2026); availability, authenticity and redistribution permission of the mirror have not been verified. Prefer vendor downloads and authorized backups.
+
+Documentation:
+- [ROLI Connect release version](https://rolisupport.freshdesk.com/en/support/solutions/articles/36000423982-check-roli-connect-is-up-to-date)
+- [Getting started with ROLI Connect](https://support.roli.com/en/support/solutions/articles/36000368139-getting-started-with-roli-connect)
+- [ROLI Dashboard manual](https://roli.com/us/manuals/dashboard)
+- [ROLI Studio Player manual](https://support.roli.com/en/support/solutions/articles/36000129214-roli-studio-player)
+- [Soundpack installation troubleshooting](https://support.roli.com/en/support/solutions/articles/36000298588-no-sound-from-certain-soundpacks-in-roli-studio-player)
+- [Studio / Equator2 authorization troubleshooting](https://support.roli.com/en/support/solutions/articles/36000342306-roli-studio-equator2-fails-to-authorise)
+- [Legacy product and NOISE knowledge base](https://rolisupport.freshdesk.com/en/support/solutions/36000180638)
+
+### Urgent owner-side test: recover purchased sounds through ROLI Connect
+
+1. Preserve any existing ROLI installations, licenses, installers and local asset directories before updating or signing out.
+2. Try signing in at My ROLI or the official authentication page using the **original** ROLI account. Do not create a new account as a substitute for existing entitlements.
+3. Download ROLI Connect from the official page or direct Windows/macOS link and install on a supported desktop. If a working older installation exists, use a separate test machine rather than replacing it.
+4. Sign in to Connect and inspect registered hardware, Apps and available sound content. Check ROLI Studio Player and the original purchased pack names. Register only legitimately owned unregistered hardware if necessary.
+5. If downloads work, save authorized installers, cached packages, local soundpacks, metadata and purchase evidence separately. Record hashes and test playback offline; keep personal data private.
+6. Record login, entitlement lookup, individual downloads, installation and offline playback as distinct pass/fail results. Report errors without credentials or session tokens.
+
+[August 2026 owner reports](https://www.reddit.com/r/ROLI/comments/1vr4j7m/roli_connect/) describe successful desktop software downloads. More recent [Connect discussion](https://www.reddit.com/r/ROLI/comments/1xcdnzt/roli_connect/) and [support complaints](https://www.reddit.com/r/ROLI/comments/1wrl0f7/how_to_register_my_product_support_havent_replied/) indicate uncertainty about registration, support and ongoing operation. No successful current account test has been performed by this project.
+
+**Critical dependency:** the official Connect download page says desktop software such as Equator2 and Studio Player must renew online authorization every 30 days. Archiving installers alone is therefore not a complete preservation solution. Ask rights holders for a durable authorized offline license or preservation release.
+
+### Administration, official outreach and possibility of rescue
+
+- [Companies House company record](https://find-and-update.company-information.service.gov.uk/company/13407346) confirms Luminary ROLI Limited remains in administration as of the snapshot. [Filing history](https://find-and-update.company-information.service.gov.uk/company/13407346/filing-history) records an administrator appointment filing dated 3 November 2026.
+- [Administration notice summary](https://www.k2-partners.com/publications/5236031) identifies joint administrators **Damian Webb and Joe Barry, RSM UK Restructuring Advisory LLP**, appointed 20 October 2026; case manager **Samir Akram**. [RSM UK contact](https://www.rsmuk.com/contact-us) and the official filings are appropriate professional routes. [The Gazette notice](https://www.thegazette.co.uk/notice/5236031) was identified but its direct page timed out during this check.
+- [WIRED, 3 November 2026](https://www.wired.com/story/roli-has-fallen-apart-and-left-customers-holding-the-bag/) reported that the founder registered a new company, Instrumental Intelligence, in August. This is a potential lead, **not evidence of an asset acquisition, confirmed buyer or commitment to restore support**.
+- [MusicTech coverage](https://musictech.com/news/industry/roli-enters-administration/) reports the administration, customer difficulties and official Discord shutdown.
+- [ROLI's 2021 restructuring announcement](https://roli.com/blog/roli-reforms-as-luminary-what-you-need-to-know) is useful historical context regarding promised continuity.
+- [Community preservation petition](https://www.change.org/p/keep-roli-software-and-purchased-sound-libraries-alive) asks to preserve software and purchased sound libraries. Signature counts change; check the original page.
+
+Administration does not establish completed liquidation. A sale, licensing agreement, authorized archive or transfer of software stewardship remains possible, but none is confirmed. Contact administrators and public developer channels respectfully, asking for: preservation of server assets and installers; continued access for existing customers; authorized offline operation; release of protocol documentation; and source release or community stewardship where third-party rights permit. No current individual ROLI employee support availability is verified.
 
 ## Android: install the original NOISE APK
 
