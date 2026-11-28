@@ -6,6 +6,8 @@ The aim is to make these expressive musical instruments useful for decades, inde
 
 > **Research snapshot: 2026-11-28.** Early research stage. This is not a working replacement for NOISE yet. No mobile soundpack archive, compatible backend, patched application or iOS release is currently provided here. Community leads are not guarantees of availability or compatibility.
 
+**Urgent preservation:** [DOWNLOADS.md — all known download links and backup checklist](DOWNLOADS.md).
+
 ## Contents
 
 - [Why this project exists](#why-this-project-exists)
@@ -94,6 +96,8 @@ Start here before duplicating work:
 - [GRAB maintainers](https://github.com/demixme/GRAB/issues): coordinate protocol and device configuration research rather than implementing the same functionality twice.
 
 ## Official services, desktop recovery and administration contacts
+
+See [DOWNLOADS.md](DOWNLOADS.md) for the full Windows/macOS direct installer inventory (including Equator v1, Cypher2 and Strobe2), mobile APKs, account-only content, firmware, manuals, local backup paths and link verification status.
 
 **Status snapshot: 2026-11-28.** A public HTML page being retrievable does not prove that its authentication, entitlement, download or support backend works. The following are public endpoints and documented recovery options; authenticated tests are still needed.
 
