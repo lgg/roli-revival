@@ -97,15 +97,15 @@ This is an independent, community-driven preservation and revival initiative for
 
 Current focus: **preserve assets while available, recover the original starter bundle, and prove offline playback.**
 
-| Phase | Completed tasks | Progress | Current status |
-| --- | ---: | --- | --- |
-| 0 · Community & evidence | 5/10 | `██████████░░░░░░░░░░` | Research underway |
-| 1 · Soundpacks & offline playback | 0/9 | `░░░░░░░░░░░░░░░░░░░░` | Critical blocker: starter bundle |
-| 2 · Backend interoperability | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Awaiting protocol evidence |
-| 3 · Android modernization | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Legacy install works; modernization pending |
-| 4 · iOS recovery | 0/6 | `░░░░░░░░░░░░░░░░░░░░` | IPA wanted |
-| 5 · Full expressive workflow | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Planned |
-| 6 · Sustainable releases | 0/5 | `░░░░░░░░░░░░░░░░░░░░` | Planned |
+| Phase | Completed tasks | Progress | Current status | Tracking issue |
+| --- | ---: | --- | --- | --- |
+| 0 · Community & evidence | 5/10 | `██████████░░░░░░░░░░` | Research underway | [#1](https://github.com/lgg/roli-revival/issues/1) |
+| 1 · Soundpacks & offline playback | 0/9 | `░░░░░░░░░░░░░░░░░░░░` | Critical blocker: starter bundle | [#2](https://github.com/lgg/roli-revival/issues/2) |
+| 2 · Backend interoperability | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Awaiting protocol evidence | [#3](https://github.com/lgg/roli-revival/issues/3) |
+| 3 · Android modernization | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Legacy install works; modernization pending | [#4](https://github.com/lgg/roli-revival/issues/4) |
+| 4 · iOS recovery | 0/6 | `░░░░░░░░░░░░░░░░░░░░` | IPA wanted | [#5](https://github.com/lgg/roli-revival/issues/5) |
+| 5 · Full expressive workflow | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Planned | [#6](https://github.com/lgg/roli-revival/issues/6) |
+| 6 · Sustainable releases | 0/5 | `░░░░░░░░░░░░░░░░░░░░` | Planned | [#7](https://github.com/lgg/roli-revival/issues/7) |
 
 This is a manually maintained snapshot of the detailed [roadmap checkboxes](#roadmap), not a percentage of code coverage, feature completeness or a release estimate. Tasks are counted equally; completing research and documentation does not mean the app has been restored. Update these counts whenever roadmap checkboxes change.
 
@@ -687,9 +687,11 @@ Preserve known-good firmware metadata and official configuration documentation. 
 
 ## Roadmap
 
-Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility and complete core workflow; **P2** = long-term expansion. Checkboxes indicate completed evidence, not intentions.
+Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility and complete core workflow; **P2** = long-term expansion. Checkboxes indicate completed evidence, not intentions. Each phase has a dedicated GitHub tracking issue with the same checklist. Use [Issues](https://github.com/lgg/roli-revival/issues) to coordinate work and link evidence; keep the README snapshot in sync when tasks are completed.
 
 ### Phase 0 — community and evidence (P0)
+
+**Tracking issue:** [#1 — Community & evidence](https://github.com/lgg/roli-revival/issues/1).
 
 - [x] Establish public research repository and consolidated roadmap.
 - [x] Identify original Android APK archives.
@@ -704,6 +706,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 
 ### Phase 1 — original assets and offline playback (P0)
 
+**Tracking issue:** [#2 — Soundpacks & offline playback](https://github.com/lgg/roli-revival/issues/2).
+
 - [ ] Recover the initial mobile bundle from an authorized source.
 - [ ] Locate and document the actual on-device storage layout.
 - [ ] Determine required metadata, indexes, formats and engines.
@@ -716,6 +720,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 
 ### Phase 2 — backend interoperability (P0/P1)
 
+**Tracking issue:** [#3 — Backend interoperability](https://github.com/lgg/roli-revival/issues/3).
+
 - [ ] Inventory actual endpoints and their purposes.
 - [ ] Distinguish essential startup dependencies from optional services.
 - [ ] Document sanitized schemas and sample responses.
@@ -726,6 +732,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 - [ ] Verify offline operation with every vendor endpoint unreachable.
 
 ### Phase 3 — Android (P1)
+
+**Tracking issue:** [#4 — Android modernization](https://github.com/lgg/roli-revival/issues/4).
 
 - [ ] Inventory native libraries, ABI and OS support.
 - [ ] Reproduce first-run failure and add diagnostics.
@@ -738,6 +746,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 
 ### Phase 4 — iOS (P1)
 
+**Tracking issue:** [#5 — iOS recovery](https://github.com/lgg/roli-revival/issues/5).
+
 - [ ] Try acquired-app recovery via App Store, iMazing and IPATool.
 - [ ] Locate authorized original IPA and preserved app-data archives.
 - [ ] Document installation options, app signing constraints and compatible OS versions.
@@ -746,6 +756,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 - [ ] Establish a maintainable, legally distributable client path.
 
 ### Phase 5 — complete expressive workflow and ecosystem (P1/P2)
+
+**Tracking issue:** [#6 — Full expressive workflow](https://github.com/lgg/roli-revival/issues/6).
 
 - [ ] Implement or restore instrument browsing, previews and favorites.
 - [ ] Implement or restore expressive synth presets, polyphonic performance, effects and mixing.
@@ -757,6 +769,8 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 - [ ] Document portable exports, backups, accessibility and long-term maintenance.
 
 ### Phase 6 — sustainable releases (P2)
+
+**Tracking issue:** [#7 — Sustainable releases](https://github.com/lgg/roli-revival/issues/7).
 
 - [ ] Publish license-reviewed source code and build instructions.
 - [ ] Establish CI with unit, integration, regression and compatibility checks.
