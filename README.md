@@ -1,15 +1,86 @@
-# ROLI Revival
+<p align="center">
+  <img src="assets/revival-mark.svg" width="132" height="132" alt="Revival — original sound-wave emblem">
+</p>
 
-**A community-driven preservation and revival project for ROLI NOISE and the BLOCKS ecosystem.**
+<h1 align="center">ROLI Revival</h1>
 
-The aim is to make these expressive musical instruments useful for decades, independently of any particular company's servers, app stores or subscriptions. This repository is an English-language research hub, troubleshooting guide, coordination point and development roadmap.
+<p align="center"><strong>Keep the music alive. Bring NOISE back.</strong></p>
+<p align="center">Preserve the instruments. Restore the sounds. Rebuild the experience.</p>
 
-> **Research snapshot: 2026-11-28.** Early research stage. This is not a working replacement for NOISE yet. No mobile soundpack archive, compatible backend, patched application or iOS release is currently provided here. Community leads are not guarantees of availability or compatibility.
+<p align="center">
+  <a href="DOWNLOADS.md">Download &amp; preserve</a> ·
+  <a href="#start-here">Quick start</a> ·
+  <a href="#project-progress">Progress</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#how-to-contribute">Contribute</a>
+</p>
 
-**Urgent preservation:** [DOWNLOADS.md — all known download links and backup checklist](DOWNLOADS.md).
+---
+
+**Great instruments deserve a future beyond the servers that once powered them.** If you ever lost yourself in the expressive touch of a Seaboard, the glow of a Lightpad or the grooves of NOISE, this project is for you. Let's bring that experience back together — and build a future in which our instruments never depend on a single company to make music.
+
+This is an independent, community-driven preservation and revival initiative for ROLI NOISE and the BLOCKS ecosystem. It is not an official ROLI project. The emblem is an original project graphic, not a ROLI logo.
+
+> **Research snapshot: 2026-11-28 · Early research / preservation.** We have a documented Android installation workaround, but the original NOISE first-run sound bundle is still blocked in our test. No working revival release, compatible backend, recovered mobile soundpack archive or iOS IPA is provided here yet.
+
+## Project progress
+
+**`██░░░░░░░░░░░░░░░░░░` 4/53 roadmap tasks complete (7.5%)**
+
+Current focus: **preserve assets while available, recover the original starter bundle, and prove offline playback.**
+
+| Phase | Completed tasks | Progress | Current status |
+| --- | ---: | --- | --- |
+| 0 · Community & evidence | 4/9 | `█████████░░░░░░░░░░░` | Research underway |
+| 1 · Soundpacks & offline playback | 0/9 | `░░░░░░░░░░░░░░░░░░░░` | Critical blocker: starter bundle |
+| 2 · Backend interoperability | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Awaiting protocol evidence |
+| 3 · Android modernization | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Legacy install works; modernization pending |
+| 4 · iOS recovery | 0/6 | `░░░░░░░░░░░░░░░░░░░░` | IPA wanted |
+| 5 · Full expressive workflow | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Planned |
+| 6 · Sustainable releases | 0/5 | `░░░░░░░░░░░░░░░░░░░░` | Planned |
+
+This is a manually maintained snapshot of the detailed [roadmap checkboxes](#roadmap), not a percentage of code coverage, feature completeness or a release estimate. Tasks are counted equally; completing research and documentation does not mean the app has been restored. Update these counts whenever roadmap checkboxes change.
+
+## Start here
+
+| What you can do today | Where to go |
+| --- | --- |
+| **Install the original Android NOISE APK** | [Step-by-step installation guide](#android-install-the-original-noise-apk) — owner-tested on Redmi Note 12S with legacy SDK / Xiaomi installation troubleshooting. The starter bundle still fails to download. |
+| **Try playing your Seaboard without NOISE** | [Bluetooth MIDI and alternative synths](#connect-and-play-without-noise) — candidate ways to play via standard MIDI/MPE; not all combinations have been owner-tested. |
+| **Save official software and your purchased content** | [DOWNLOADS.md](DOWNLOADS.md) — Windows/macOS installers, APKs, firmware/documentation leads, local backup paths and link status. Current authenticated downloads need verification. |
+| **Preserve an old working phone** | [Soundpack preservation](#preserve-mobile-soundpacks) and [iOS recovery](#ios-recover-the-original-app) — do not uninstall, clear data or update the sole working installation. |
+| **Join the rescue effort** | [Community and coordination](#community-and-coordination) · [Open an issue](https://github.com/lgg/roli-revival/issues/new) · [Preservation petition](https://www.change.org/p/keep-roli-software-and-purchased-sound-libraries-alive). |
+
+## Next milestones
+
+| Priority | Next step | Success looks like |
+| --- | --- | --- |
+| P0 | Preserve the remaining downloads and connect with ROLI Vault / existing owners | Verified installer and asset inventory with versions, hashes and provenance |
+| P0 | Recover an authorized original mobile starter bundle | Known-good local bundle and documented file layout |
+| P0 | Reproduce offline startup and original instrument playback | First sound played in NOISE without vendor services |
+| P0 | Investigate desktop purchase recovery and mobile/desktop compatibility | Reproducible recovery results for legitimately acquired packs |
+| P0/P1 | Document essential API behavior and test local import | Evidence-based decision on whether a compatible backend is required |
+| P1 | Recover iOS app/data and modernize Android | Device compatibility matrix and a sustainable client path |
+
+## Help wanted — every contribution counts
+
+- **Own a working NOISE installation?** Preserve it first. Report your device, app version, offline behavior and soundpack names. Do not post private backups or paid assets.
+- **Have old installers, manuals or purchased libraries?** Record their versions, sizes and SHA-256 hashes and help maintain the [download inventory](DOWNLOADS.md).
+- **Develop audio, Android, iOS or backend software?** Pick a [roadmap](#roadmap) task, document what you can reproduce, and share a minimal test or independently written implementation.
+- **Know the ROLI community or former maintainers?** Help coordinate with existing projects and request an authorized preservation release.
+- **Just love these instruments?** Share this repository, sign the [community petition](https://www.change.org/p/keep-roli-software-and-purchased-sound-libraries-alive), and tell us what you miss about NOISE.
+
+Start with a [GitHub issue](https://github.com/lgg/roli-revival/issues/new) or a documentation pull request. You do not need to be a developer to help.
+
+---
 
 ## Contents
 
+- [Project progress](#project-progress)
+- [Start here](#start-here)
+- [Next milestones](#next-milestones)
+- [Help wanted](#help-wanted--every-contribution-counts)
+- [Download and preservation checklist](DOWNLOADS.md)
 - [Why this project exists](#why-this-project-exists)
 - [Current status](#current-status)
 - [Community and coordination](#community-and-coordination)
@@ -509,7 +580,7 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 - [ ] Contact owners and developers in the IPA and Android threads.
 - [ ] Locate official documentation snapshots and archive permitted material.
 - [ ] Build a version / SHA-256 / signature manifest for original binaries.
-- [ ] Publish a contributor-friendly compatibility report template.
+- [x] Publish a contributor-friendly compatibility report template.
 - [ ] Request an authorized preservation release, API documentation or source release from relevant rights holders.
 
 ### Phase 1 — original assets and offline playback (P0)
