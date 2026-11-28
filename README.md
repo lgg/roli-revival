@@ -11,6 +11,8 @@
   <a href="DOWNLOADS.md">Download &amp; preserve</a> ·
   <a href="#start-here">Quick start</a> ·
   <a href="#project-progress">Progress</a> ·
+  <a href="#table-of-contents">Contents</a> ·
+  <a href="https://github.com/roli-revival-org">GitHub organization</a> ·
   <a href="#roadmap">Roadmap</a> ·
   <a href="#how-to-contribute">Contribute</a>
 </p>
@@ -23,15 +25,81 @@ This is an independent, community-driven preservation and revival initiative for
 
 > **Research snapshot: 2026-11-28 · Early research / preservation.** We have a documented Android installation workaround, but the original NOISE first-run sound bundle is still blocked in our test. No working revival release, compatible backend, recovered mobile soundpack archive or iOS IPA is provided here yet.
 
+## Table of contents
+
+- [Download and preservation checklist (DOWNLOADS.md)](DOWNLOADS.md)
+- [Project progress](#project-progress)
+- [Start here](#start-here)
+- [Next milestones](#next-milestones)
+- [Help wanted — every contribution counts](#help-wanted--every-contribution-counts)
+- [Why this project exists](#why-this-project-exists)
+- [Current status](#current-status)
+- [Community and coordination](#community-and-coordination)
+  - [Specific people and leads](#specific-people-and-leads)
+- [ROLI Revival GitHub organization](#roli-revival-github-organization)
+  - [Key repositories](#key-repositories)
+  - [All public repositories](#all-public-repositories)
+- [Official services, desktop recovery and administration contacts](#official-services-desktop-recovery-and-administration-contacts)
+  - [Desktop software download links](#desktop-software-download-links)
+  - [Urgent owner-side test: recover purchased sounds through ROLI Connect](#urgent-owner-side-test-recover-purchased-sounds-through-roli-connect)
+  - [Administration, official outreach and possibility of rescue](#administration-official-outreach-and-possibility-of-rescue)
+- [Android: install the original NOISE APK](#android-install-the-original-noise-apk)
+  - [Original releases](#original-releases)
+  - [Why normal installation fails](#why-normal-installation-fails)
+  - [Method A: Shizuku + Install with Options (no PC or root required)](#method-a-shizuku--install-with-options-no-pc-or-root-required)
+    - [Xiaomi / Redmi / POCO: INSTALL_FAILED_USER_RESTRICTED](#xiaomi--redmi--poco-install_failed_user_restricted)
+  - [Method B: ADB from a computer](#method-b-adb-from-a-computer)
+  - [Safety and diagnostics](#safety-and-diagnostics)
+- [Connect and play without NOISE](#connect-and-play-without-noise)
+  - [Within NOISE](#within-noise)
+  - [Android alternatives](#android-alternatives)
+  - [iOS and desktop alternatives](#ios-and-desktop-alternatives)
+- [Preserve mobile soundpacks](#preserve-mobile-soundpacks)
+  - [Potential sources](#potential-sources)
+  - [Desktop paths to investigate](#desktop-paths-to-investigate)
+  - [Inventory schema](#inventory-schema)
+  - [Preservation steps for existing devices](#preservation-steps-for-existing-devices)
+- [iOS: recover the original app](#ios-recover-the-original-app)
+  - [Recovery A: previous App Store acquisition](#recovery-a-previous-app-store-acquisition)
+  - [Recovery B: iMazing](#recovery-b-imazing)
+  - [Recovery C: IPATool](#recovery-c-ipatool)
+  - [Recovery D: existing iPhones and backups](#recovery-d-existing-iphones-and-backups)
+- [Technical research](#technical-research)
+  - [Track A — application inventory and Android modernization](#track-a--application-inventory-and-android-modernization)
+  - [Track B — backend and network research](#track-b--backend-and-network-research)
+  - [Research toolchain](#research-toolchain)
+- [Proposed backend and offline architecture](#proposed-backend-and-offline-architecture)
+  - [Principles](#principles)
+  - [Proposed minimal milestones](#proposed-minimal-milestones)
+- [Related open-source projects](#related-open-source-projects)
+  - [Related hardware preservation](#related-hardware-preservation)
+- [Roadmap](#roadmap)
+  - [Phase 0 — community and evidence (P0)](#phase-0--community-and-evidence-p0)
+  - [Phase 1 — original assets and offline playback (P0)](#phase-1--original-assets-and-offline-playback-p0)
+  - [Phase 2 — backend interoperability (P0/P1)](#phase-2--backend-interoperability-p0p1)
+  - [Phase 3 — Android (P1)](#phase-3--android-p1)
+  - [Phase 4 — iOS (P1)](#phase-4--ios-p1)
+  - [Phase 5 — complete expressive workflow and ecosystem (P1/P2)](#phase-5--complete-expressive-workflow-and-ecosystem-p1p2)
+  - [Phase 6 — sustainable releases (P2)](#phase-6--sustainable-releases-p2)
+- [Testing and acceptance criteria](#testing-and-acceptance-criteria)
+  - [Minimum viable revival](#minimum-viable-revival)
+  - [Full original-workflow target](#full-original-workflow-target)
+  - [Initial device matrix](#initial-device-matrix)
+- [How to contribute](#how-to-contribute)
+  - [Message for the community](#message-for-the-community)
+- [Preservation and licensing](#preservation-and-licensing)
+
+---
+
 ## Project progress
 
-**`██░░░░░░░░░░░░░░░░░░` 4/53 roadmap tasks complete (7.5%)**
+**`██░░░░░░░░░░░░░░░░░░` 5/54 roadmap tasks complete (9.3%)**
 
 Current focus: **preserve assets while available, recover the original starter bundle, and prove offline playback.**
 
 | Phase | Completed tasks | Progress | Current status |
 | --- | ---: | --- | --- |
-| 0 · Community & evidence | 4/9 | `█████████░░░░░░░░░░░` | Research underway |
+| 0 · Community & evidence | 5/10 | `██████████░░░░░░░░░░` | Research underway |
 | 1 · Soundpacks & offline playback | 0/9 | `░░░░░░░░░░░░░░░░░░░░` | Critical blocker: starter bundle |
 | 2 · Backend interoperability | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Awaiting protocol evidence |
 | 3 · Android modernization | 0/8 | `░░░░░░░░░░░░░░░░░░░░` | Legacy install works; modernization pending |
@@ -49,6 +117,7 @@ This is a manually maintained snapshot of the detailed [roadmap checkboxes](#roa
 | **Try playing your Seaboard without NOISE** | [Bluetooth MIDI and alternative synths](#connect-and-play-without-noise) — candidate ways to play via standard MIDI/MPE; not all combinations have been owner-tested. |
 | **Save official software and your purchased content** | [DOWNLOADS.md](DOWNLOADS.md) — Windows/macOS installers, APKs, firmware/documentation leads, local backup paths and link status. Current authenticated downloads need verification. |
 | **Preserve an old working phone** | [Soundpack preservation](#preserve-mobile-soundpacks) and [iOS recovery](#ios-recover-the-original-app) — do not uninstall, clear data or update the sole working installation. |
+| **Explore preserved source code** | [ROLI Revival GitHub organization](https://github.com/roli-revival-org) — public forks and issue trackers for community development. |
 | **Join the rescue effort** | [Community and coordination](#community-and-coordination) · [Open an issue](https://github.com/lgg/roli-revival/issues/new) · [Preservation petition](https://www.change.org/p/keep-roli-software-and-purchased-sound-libraries-alive). |
 
 ## Next milestones
@@ -70,32 +139,9 @@ This is a manually maintained snapshot of the detailed [roadmap checkboxes](#roa
 - **Know the ROLI community or former maintainers?** Help coordinate with existing projects and request an authorized preservation release.
 - **Just love these instruments?** Share this repository, sign the [community petition](https://www.change.org/p/keep-roli-software-and-purchased-sound-libraries-alive), and tell us what you miss about NOISE.
 
-Start with a [GitHub issue](https://github.com/lgg/roli-revival/issues/new) or a documentation pull request. You do not need to be a developer to help.
+Start with a [GitHub issue](https://github.com/lgg/roli-revival/issues/new), a documentation pull request, or an issue in the [organization's relevant fork](#roli-revival-github-organization). You do not need to be a developer to help.
 
 ---
-
-## Contents
-
-- [Project progress](#project-progress)
-- [Start here](#start-here)
-- [Next milestones](#next-milestones)
-- [Help wanted](#help-wanted--every-contribution-counts)
-- [Download and preservation checklist](DOWNLOADS.md)
-- [Why this project exists](#why-this-project-exists)
-- [Current status](#current-status)
-- [Community and coordination](#community-and-coordination)
-- [Official services, desktop recovery and administration contacts](#official-services-desktop-recovery-and-administration-contacts)
-- [Android: install the original NOISE APK](#android-install-the-original-noise-apk)
-- [Connect and play without NOISE](#connect-and-play-without-noise)
-- [Preserve mobile soundpacks](#preserve-mobile-soundpacks)
-- [iOS: recover the original app](#ios-recover-the-original-app)
-- [Technical research](#technical-research)
-- [Proposed backend and offline architecture](#proposed-backend-and-offline-architecture)
-- [Related open-source projects](#related-open-source-projects)
-- [Roadmap](#roadmap)
-- [Testing and acceptance criteria](#testing-and-acceptance-criteria)
-- [How to contribute](#how-to-contribute)
-- [Preservation and licensing](#preservation-and-licensing)
 
 ## Why this project exists
 
@@ -165,6 +211,78 @@ Start here before duplicating work:
 - **u/Quantum_Crusher** was identified in earlier research as a ROLI Vault organizer; confirm attribution in the archive thread and ask whether the mobile starter bundle is in the inventory.
 - An earlier report in the Android discussion suggested that an owner had downloaded soundpacks and could investigate their recovery. Exact comment and recovered files have not yet been verified; follow up in the thread.
 - [GRAB maintainers](https://github.com/demixme/GRAB/issues): coordinate protocol and device configuration research rather than implementing the same functionality twice.
+
+## ROLI Revival GitHub organization
+
+**[roli-revival-org](https://github.com/roli-revival-org) — community source-code preservation and development workspace.**
+
+Alongside this central research repository, the organization maintains public forks of historical ROLI repositories and related open-source projects so the community can preserve source history, investigate compatibility, and coordinate fixes even if original upstream repositories become unavailable. GitHub Issues have been enabled across the forks by the project organizer (owner report); this does not mean historical upstream issue threads have been imported.
+
+- [Browse all organization repositories](https://github.com/orgs/roli-revival-org/repositories)
+- [Open issues across the organization](https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Aroli-revival-org)
+- [Central research and roadmap issues](https://github.com/lgg/roli-revival/issues)
+
+Use the central repository for cross-project research, preservation requests and coordination. Use an individual fork's issue tracker for reproducible bugs, compatibility work, build fixes and implementation proposals specific to that codebase. Link upstream issues where relevant; respect the original licenses and attribution.
+
+### Key repositories
+
+| Community fork | Issue tracker |
+| --- | --- |
+| [BLOCKS-SDK](https://github.com/roli-revival-org/BLOCKS-SDK) | [Issues](https://github.com/roli-revival-org/BLOCKS-SDK/issues) |
+| [Littlefoot-Examples](https://github.com/roli-revival-org/Littlefoot-Examples) | [Issues](https://github.com/roli-revival-org/Littlefoot-Examples/issues) |
+| [mpejs](https://github.com/roli-revival-org/mpejs) | [Issues](https://github.com/roli-revival-org/mpejs/issues) |
+| [SeaboardAPI](https://github.com/roli-revival-org/SeaboardAPI) | [Issues](https://github.com/roli-revival-org/SeaboardAPI/issues) |
+| [roli_blocks_basics](https://github.com/roli-revival-org/roli_blocks_basics) | [Issues](https://github.com/roli-revival-org/roli_blocks_basics/issues) |
+| [MIDIApps](https://github.com/roli-revival-org/MIDIApps) | [Issues](https://github.com/roli-revival-org/MIDIApps/issues) |
+| [midievents](https://github.com/roli-revival-org/midievents) | [Issues](https://github.com/roli-revival-org/midievents/issues) |
+| [GRAB](https://github.com/roli-revival-org/GRAB) | [Issues](https://github.com/roli-revival-org/GRAB/issues) |
+| [surge](https://github.com/roli-revival-org/surge) | [Issues](https://github.com/roli-revival-org/surge/issues) |
+| [MPE-Sound-Module](https://github.com/roli-revival-org/MPE-Sound-Module) | [Issues](https://github.com/roli-revival-org/MPE-Sound-Module/issues) |
+| [JUCE-fork](https://github.com/roli-revival-org/JUCE-fork) | [Issues](https://github.com/roli-revival-org/JUCE-fork/issues) |
+| [pluginval](https://github.com/roli-revival-org/pluginval) | [Issues](https://github.com/roli-revival-org/pluginval/issues) |
+
+### All public repositories
+
+**31 public repositories** discovered through GitHub on 2026-11-28. This is a snapshot; use the organization repository list for the latest inventory. Fork availability does not establish buildability or active maintenance.
+
+<details>
+<summary>Show the complete repository and issue tracker directory</summary>
+
+| Repository | Issue tracker |
+| --- | --- |
+| [BLOCKS-SDK](https://github.com/roli-revival-org/BLOCKS-SDK) | [Issues](https://github.com/roli-revival-org/BLOCKS-SDK/issues) |
+| [expo](https://github.com/roli-revival-org/expo) | [Issues](https://github.com/roli-revival-org/expo/issues) |
+| [expo-gl](https://github.com/roli-revival-org/expo-gl) | [Issues](https://github.com/roli-revival-org/expo-gl/issues) |
+| [gl-react](https://github.com/roli-revival-org/gl-react) | [Issues](https://github.com/roli-revival-org/gl-react/issues) |
+| [GRAB](https://github.com/roli-revival-org/GRAB) | [Issues](https://github.com/roli-revival-org/GRAB/issues) |
+| [JUCE-fork](https://github.com/roli-revival-org/JUCE-fork) | [Issues](https://github.com/roli-revival-org/JUCE-fork/issues) |
+| [JUCEUnrealBridge](https://github.com/roli-revival-org/JUCEUnrealBridge) | [Issues](https://github.com/roli-revival-org/JUCEUnrealBridge/issues) |
+| [libfixmath](https://github.com/roli-revival-org/libfixmath) | [Issues](https://github.com/roli-revival-org/libfixmath/issues) |
+| [Littlefoot-Examples](https://github.com/roli-revival-org/Littlefoot-Examples) | [Issues](https://github.com/roli-revival-org/Littlefoot-Examples/issues) |
+| [meta-juce](https://github.com/roli-revival-org/meta-juce) | [Issues](https://github.com/roli-revival-org/meta-juce/issues) |
+| [MIDIApps](https://github.com/roli-revival-org/MIDIApps) | [Issues](https://github.com/roli-revival-org/MIDIApps/issues) |
+| [midievents](https://github.com/roli-revival-org/midievents) | [Issues](https://github.com/roli-revival-org/midievents/issues) |
+| [MPE-Sound-Module](https://github.com/roli-revival-org/MPE-Sound-Module) | [Issues](https://github.com/roli-revival-org/MPE-Sound-Module/issues) |
+| [mpejs](https://github.com/roli-revival-org/mpejs) | [Issues](https://github.com/roli-revival-org/mpejs/issues) |
+| [nock](https://github.com/roli-revival-org/nock) | [Issues](https://github.com/roli-revival-org/nock/issues) |
+| [node-winreg](https://github.com/roli-revival-org/node-winreg) | [Issues](https://github.com/roli-revival-org/node-winreg/issues) |
+| [pluginval](https://github.com/roli-revival-org/pluginval) | [Issues](https://github.com/roli-revival-org/pluginval/issues) |
+| [poky](https://github.com/roli-revival-org/poky) | [Issues](https://github.com/roli-revival-org/poky/issues) |
+| [project-name-generator](https://github.com/roli-revival-org/project-name-generator) | [Issues](https://github.com/roli-revival-org/project-name-generator/issues) |
+| [react-dimensions](https://github.com/roli-revival-org/react-dimensions) | [Issues](https://github.com/roli-revival-org/react-dimensions/issues) |
+| [react-native-static-safe-area-insets](https://github.com/roli-revival-org/react-native-static-safe-area-insets) | [Issues](https://github.com/roli-revival-org/react-native-static-safe-area-insets/issues) |
+| [react-native-unity-view](https://github.com/roli-revival-org/react-native-unity-view) | [Issues](https://github.com/roli-revival-org/react-native-unity-view/issues) |
+| [react-native-unity-view-1](https://github.com/roli-revival-org/react-native-unity-view-1) | [Issues](https://github.com/roli-revival-org/react-native-unity-view-1/issues) |
+| [react-native-webgl](https://github.com/roli-revival-org/react-native-webgl) | [Issues](https://github.com/roli-revival-org/react-native-webgl/issues) |
+| [react-navigation](https://github.com/roli-revival-org/react-navigation) | [Issues](https://github.com/roli-revival-org/react-navigation/issues) |
+| [regl-1](https://github.com/roli-revival-org/regl-1) | [Issues](https://github.com/roli-revival-org/regl-1/issues) |
+| [roli_blocks_basics](https://github.com/roli-revival-org/roli_blocks_basics) | [Issues](https://github.com/roli-revival-org/roli_blocks_basics/issues) |
+| [SeaboardAPI](https://github.com/roli-revival-org/SeaboardAPI) | [Issues](https://github.com/roli-revival-org/SeaboardAPI/issues) |
+| [serial-to-alsa](https://github.com/roli-revival-org/serial-to-alsa) | [Issues](https://github.com/roli-revival-org/serial-to-alsa/issues) |
+| [surge](https://github.com/roli-revival-org/surge) | [Issues](https://github.com/roli-revival-org/surge/issues) |
+| [XcodeEditor](https://github.com/roli-revival-org/XcodeEditor) | [Issues](https://github.com/roli-revival-org/XcodeEditor/issues) |
+
+</details>
 
 ## Official services, desktop recovery and administration contacts
 
@@ -581,6 +699,7 @@ Priority: **P0** = urgent preservation / playable MVP; **P1** = compatibility an
 - [ ] Locate official documentation snapshots and archive permitted material.
 - [ ] Build a version / SHA-256 / signature manifest for original binaries.
 - [x] Publish a contributor-friendly compatibility report template.
+- [x] Establish a public GitHub organization with preserved forks and issue trackers (organizer report; public repository inventory verified).
 - [ ] Request an authorized preservation release, API documentation or source release from relevant rights holders.
 
 ### Phase 1 — original assets and offline playback (P0)
