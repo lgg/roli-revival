@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Revival — keep the music alive</title>
+  <desc id="desc">An original circular sound-wave emblem in mint and violet on a dark field.</desc>
+  <defs>
+    <linearGradient id="pulse" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#69F5C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="152" height="152" rx="38" fill="#111827" stroke="#354158" stroke-width="2"/>
+  <circle cx="80" cy="80" r="54" fill="none" stroke="#29364B" stroke-width="2"/>
+  <path d="M35 50 A54 54 0 0 1 125 50 M125 110 A54 54 0 0 1 35 110" fill="none" stroke="url(#pulse)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 80 H43 C49 80 51 61 58 61 S67 106 75 106 S84 43 92 43 S101 92 108 92 S117 80 124 80 H136" fill="none" stroke="url(#pulse)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="80" r="3" fill="#A78BFA"/>
+  <circle cx="136" cy="80" r="3" fill="#69F5C7"/>
+</svg>
